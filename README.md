@@ -1,7 +1,6 @@
 ## Hi there 👋
 - 🌱 I’m currently learning CS
 - Member of Mensa Korea
-- 📫 How to reach me: jmchoi4u@gmail.com
 
 
 <!--
